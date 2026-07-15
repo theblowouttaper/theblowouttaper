@@ -1,16 +1,14 @@
-## Hi there 👋
+# The Blowout Taper ✂️
 
-<!--
-**theblowouttaper/theblowouttaper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Your complete guide to the **blowout taper haircut** — style breakdowns, step-by-step how-to's, hair-type guides, and real barber tips.
 
-Here are some ideas to get you started:
+🔗 Visit the full guide: [theblowouttaper.com](https://theblowouttaper.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What you'll find there:
+- Taper height breakdowns (low, mid, high)
+- Styling routines for every hair type
+- Comparisons (taper vs. fade, blowout taper vs. burst fade)
+- What to say to your barber for the exact look you want
+
+---
+*Guide written and maintained by a licensed barber.*
